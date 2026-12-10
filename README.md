@@ -21,6 +21,6 @@ npm run dev
 ```
 
 ## Live URL
-Add your Vercel/Netlify link here.
+https://brandoptix-project3-product-dashboa.vercel.app/
 
 Author: Tasu Kumari
